@@ -649,10 +649,10 @@ function openProductModal(productId) {
             document.getElementById("productModal");
     }
 
-    const content =
+     content =
         modal.querySelector(".modal-content-area");
 
-    content.innerHTML = `
+    content.innerHTML = 
 
         <div class="product-modal-content">
 
