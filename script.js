@@ -145,6 +145,8 @@ let productRatings =
     JSON.parse(localStorage.getItem("ebuyRatings")) || {};
 let ratedProducts =
     JSON.parse(localStorage.getItem("ebuyRatedProducts")) || [];
+let productReviews =
+    JSON.parse(localStorage.getItem("ebuyReviews")) || {};
 
 
 /* =========================
