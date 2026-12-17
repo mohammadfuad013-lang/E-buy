@@ -398,7 +398,6 @@ function filterProducts() {
     renderProducts(filtered);
 }
 
-
 if (searchInput) {
     searchInput.addEventListener(
         "input",
