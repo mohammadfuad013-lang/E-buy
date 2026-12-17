@@ -3788,3 +3788,37 @@ padding-bottom: 55px;
         display: none !important;
     }
 }
+/* MOBILE HEADER IMPROVEMENT */
+
+@media (max-width: 768px) {
+
+    .top-header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px;
+        padding: 12px 15px;
+    }
+
+    .top-header .logo {
+        order: 1;
+        margin-right: auto;
+    }
+
+    .header-actions {
+        order: 2;
+        display: flex;
+        gap: 6px;
+    }
+
+    .mobile-menu-btn {
+        order: 3;
+    }
+
+    .search-box {
+        order: 4;
+        flex: 1 0 100%;
+        width: 100%;
+    }
+
+}
