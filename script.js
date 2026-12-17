@@ -327,6 +327,19 @@ function renderProducts(list = products) {
     <span>⭐ ${rating.average}</span>
     <small>(${rating.count} ratings)</small>
 </div>
+<div class="rating-actions">
+    <span>Rate this product:</span>
+
+    <div class="rating-stars">
+        ${[1, 2, 3, 4, 5].map(star => `
+            <button
+                type="button"
+                onclick="rateProduct(${product.id}, ${star})"
+                aria-label="Rate ${star} stars"
+            >★</button>
+        `).join("")}
+    </div>
+</div>
 
                     <div class="product-price">
                         ${formatPrice(product.price)}
