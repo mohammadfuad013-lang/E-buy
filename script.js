@@ -787,12 +787,12 @@ function setupSellForm() {
 
         const location =
             form.querySelector(
-                '[name="location"], #location'
+                '[name="location"], #sellLocation'
             )?.value.trim();
 
         const description =
             form.querySelector(
-                '[name="description"], #description'
+                '[name="description"], #sellDescription'
             )?.value.trim();
 
         const imageInput =
