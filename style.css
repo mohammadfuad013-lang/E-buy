@@ -3317,6 +3317,7 @@ padding-bottom: 55px;
     .hero-content > p:not(.hero-small) {
         font-size: 14px;
     }
+   
 
     .hero-buttons {
         flex-direction: column;
