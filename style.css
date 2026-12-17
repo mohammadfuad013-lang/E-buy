@@ -2018,3 +2018,97 @@ button,
         padding: 25px;
     }
 }
+/* =================================
+   E-BUY MODERN HERO REDESIGN
+================================= */
+
+.hero {
+    min-height: 520px;
+    padding: 90px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+        radial-gradient(circle at 85% 20%, #dce8ff, transparent 35%),
+        linear-gradient(135deg, #f8fbff, #edf3ff);
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 850px;
+    text-align: center;
+    margin: auto;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 68px);
+    font-weight: 900;
+    letter-spacing: -2px;
+    line-height: 1.12;
+    margin-bottom: 25px;
+    color: #101828;
+}
+
+.hero p {
+    max-width: 680px;
+    margin: 0 auto 35px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #667085;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.hero-buttons a {
+    min-width: 175px;
+    padding: 16px 22px;
+    border-radius: 12px;
+    background: #155eef;
+    color: white;
+    font-weight: 800;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(21,94,239,0.18);
+    transition: 0.3s ease;
+}
+
+.hero-buttons a:hover {
+    background: #0046c7;
+    transform: translateY(-4px);
+}
+
+.hero-buttons a:last-child {
+    background: white;
+    color: #155eef;
+    border: 1px solid #d0ddf8;
+    box-shadow: none;
+}
+
+@media (max-width: 600px) {
+    .hero {
+        min-height: auto;
+        padding: 65px 18px;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+        letter-spacing: -1.5px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons a {
+        width: 100%;
+    }
+}
