@@ -2112,3 +2112,7 @@ button,
         width: 100%;
     }
 }
+.hero {
+    background: yellow !important;
+    min-height: 300px !important;
+}
