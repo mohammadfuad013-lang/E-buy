@@ -249,8 +249,12 @@ function getRatingInfo(productId) {
     };
 }
 /* SUBMIT PRODUCT RATING */
-
 function rateProduct(productId, stars) {
+
+    if (ratedProducts.includes(productId)) {
+        showToast("You have already rated this product!");
+        return;
+    }
 
     if (!productRatings[productId]) {
         productRatings[productId] = {
@@ -262,9 +266,16 @@ function rateProduct(productId, stars) {
     productRatings[productId].total += stars;
     productRatings[productId].count += 1;
 
+    ratedProducts.push(productId);
+
     localStorage.setItem(
         "ebuyRatings",
         JSON.stringify(productRatings)
+    );
+
+    localStorage.setItem(
+        "ebuyRatedProducts",
+        JSON.stringify(ratedProducts)
     );
 
     filterProducts();
