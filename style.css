@@ -3843,3 +3843,22 @@ padding-bottom: 55px;
     color: #ffffff;
     transform: scale(1.08);
 }
+/* PRODUCT RATING */
+
+.product-rating {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin: 8px 0;
+}
+
+.product-rating span {
+    color: #f59e0b;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.product-rating small {
+    color: #64748b;
+    font-size: 12px;
+}
