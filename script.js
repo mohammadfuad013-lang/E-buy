@@ -767,7 +767,7 @@ function setupSellForm() {
 
         const name =
             form.querySelector(
-                '[name="productName"], #productName'
+                '[name="productName"], #sellProductName'
             )?.value.trim();
 
         const category =
