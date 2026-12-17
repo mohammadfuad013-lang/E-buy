@@ -269,6 +269,7 @@ function renderProducts(list = products) {
     productGrid.innerHTML = list.map(product => {
 
         const isFavorite = wishlist.includes(product.id);
+       const rating = getRatingInfo(product.id);
 
         return `
             <article class="product-card">
@@ -299,6 +300,10 @@ function renderProducts(list = products) {
                     <h3 class="product-name">
                         ${product.name}
                     </h3>
+                    <div class="product-rating">
+    <span>⭐ ${rating.average}</span>
+    <small>(${rating.count} ratings)</small>
+</div>
 
                     <div class="product-price">
                         ${formatPrice(product.price)}
