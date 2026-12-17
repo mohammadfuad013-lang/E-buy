@@ -3822,3 +3822,24 @@ padding-bottom: 55px;
     }
 
 }
+/* CLEAR SEARCH BUTTON */
+
+.clear-search-btn {
+    border: none;
+    background: #eff6ff;
+    color: #155eef;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 8px;
+    transition: 0.2s ease;
+}
+
+.clear-search-btn:hover {
+    background: #155eef;
+    color: #ffffff;
+    transform: scale(1.08);
+}
