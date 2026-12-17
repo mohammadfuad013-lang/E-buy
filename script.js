@@ -240,11 +240,34 @@ function getRatingInfo(productId) {
             count: 0
         };
     }
-
+   
     return {
         average: (rating.total / rating.count).toFixed(1),
         count: rating.count
     };
+}
+/* SUBMIT PRODUCT RATING */
+
+function rateProduct(productId, stars) {
+
+    if (!productRatings[productId]) {
+        productRatings[productId] = {
+            total: 0,
+            count: 0
+        };
+    }
+
+    productRatings[productId].total += stars;
+    productRatings[productId].count += 1;
+
+    localStorage.setItem(
+        "ebuyRatings",
+        JSON.stringify(productRatings)
+    );
+
+    filterProducts();
+
+    showToast("Thank you for rating this product! ⭐");
 }
 
 /* =========================
