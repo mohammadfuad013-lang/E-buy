@@ -1954,3 +1954,67 @@ button,
         padding: 7px 10px;
     }
 }
+/* ===== E-BUY MARKETPLACE CARDS FIX ===== */
+
+.marketplace-actions {
+    width: 92%;
+    max-width: 1200px;
+    margin: -35px auto 60px;
+    position: relative;
+    z-index: 5;
+}
+
+.marketplace-actions,
+.marketplace-actions .action-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.marketplace-card {
+    background: #ffffff;
+    border: 1px solid #e5eaf2;
+    border-radius: 20px;
+    padding: 30px;
+    min-width: 0;
+    box-shadow: 0 12px 30px rgba(16, 24, 40, 0.07);
+    transition: 0.3s ease;
+}
+
+.marketplace-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 38px rgba(16, 24, 40, 0.12);
+}
+
+.marketplace-card h3 {
+    color: #101828;
+    font-size: 25px;
+    margin: 12px 0;
+}
+
+.marketplace-card p {
+    color: #667085;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.marketplace-card a {
+    color: #155eef;
+    font-weight: 700;
+}
+
+@media (max-width: 780px) {
+    .marketplace-actions,
+    .marketplace-actions .action-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .marketplace-actions {
+        width: 92%;
+        margin: 25px auto 45px;
+    }
+
+    .marketplace-card {
+        padding: 25px;
+    }
+}
