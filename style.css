@@ -2936,3 +2936,218 @@ padding-bottom: 55px;
 }
 
 }
+/* =================================
+   E-BUY — PREMIUM SELL SECTION
+================================= */
+
+.sell-section {
+    padding-top: 80px;
+    padding-bottom: 85px;
+    background: #f8faff;
+}
+
+.sell-header {
+    margin-bottom: 35px;
+}
+
+.sell-header h2 {
+    color: #101828;
+    font-size: clamp(26px, 5vw, 36px);
+    font-weight: 900;
+    line-height: 1.3;
+    margin: 10px 0;
+}
+
+.sell-header p:not(.section-label) {
+    color: #667085;
+    line-height: 1.7;
+}
+
+/* Main layout */
+
+.sell-layout {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 35px;
+    align-items: start;
+}
+
+/* Selling steps */
+
+.sell-info {
+    display: grid;
+    gap: 18px;
+}
+
+.sell-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 23px;
+    background: #ffffff;
+    border: 1px solid #e5eaf3;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(16,24,40,0.04);
+    transition: 0.3s ease;
+}
+
+.sell-step:hover {
+    transform: translateY(-4px);
+    border-color: #b8ceff;
+    box-shadow: 0 10px 25px rgba(21,94,239,0.09);
+}
+
+.sell-step > span {
+    min-width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    background: #eaf1ff;
+    color: #155eef;
+    font-size: 19px;
+    font-weight: 900;
+}
+
+.sell-step h3 {
+    color: #101828;
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.sell-step p {
+    color: #667085;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Listing form */
+
+.form-card {
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #e5eaf3;
+    border-radius: 22px;
+    box-shadow: 0 10px 30px rgba(16,24,40,0.06);
+}
+
+.form-card h2 {
+    color: #101828;
+    font-size: 25px;
+    font-weight: 900;
+    margin-bottom: 8px;
+}
+
+.form-description {
+    color: #667085;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Form fields */
+
+.form-card .form-group {
+    margin-bottom: 19px;
+}
+
+.form-card label {
+    display: block;
+    margin-bottom: 8px;
+    color: #344054;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.form-card input,
+.form-card select,
+.form-card textarea {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 14px;
+    border: 1px solid #dce4f0;
+    border-radius: 11px;
+    background: #ffffff;
+    color: #101828;
+    font-size: 14px;
+    outline: none;
+    transition: 0.25s ease;
+}
+
+.form-card textarea {
+    resize: vertical;
+}
+
+.form-card input:focus,
+.form-card select:focus,
+.form-card textarea:focus {
+    border-color: #155eef;
+    box-shadow: 0 0 0 3px rgba(21,94,239,0.1);
+}
+
+/* Two-column fields */
+
+.form-card .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+/* Photo upload */
+
+.form-card input[type="file"] {
+    min-height: auto;
+    padding: 13px;
+    background: #f8faff;
+    border: 1px dashed #a8bce0;
+    cursor: pointer;
+}
+
+/* Publish button */
+
+.submit-listing-btn {
+    width: 100%;
+    min-height: 50px;
+    border: none;
+    border-radius: 12px;
+    background: #155eef;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 850;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.submit-listing-btn:hover {
+    background: #0046c7;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(21,94,239,0.2);
+}
+
+/* Mobile layout */
+
+@media (max-width: 780px) {
+    .sell-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .sell-section {
+        padding-top: 50px;
+        padding-bottom: 55px;
+    }
+
+    .form-card {
+        padding: 20px 16px;
+    }
+
+    .form-card .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .sell-step {
+        padding: 18px;
+    }
+}
