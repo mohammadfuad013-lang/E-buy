@@ -1788,9 +1788,169 @@ button,
     #productModal .product-modal-image {
         height: 220px;
     }
+   
 
     #productModal .product-modal-info h2 {
         font-size: 22px;
     }
 
+}
+/* =================================
+   E-BUY MODERN HEADER REDESIGN
+================================= */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255,255,255,0.96);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid #e8edf5;
+    box-shadow: 0 4px 20px rgba(16,24,40,0.04);
+}
+
+.top-header {
+    width: min(1250px, 94%);
+    min-height: 82px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 22px;
+}
+
+.header .logo {
+    font-size: 30px;
+    font-weight: 900;
+    color: #155eef;
+    letter-spacing: -1.5px;
+}
+
+.header .logo span {
+    color: #101828;
+}
+
+.header .search-box {
+    flex: 1;
+    max-width: 500px;
+    display: flex;
+    align-items: center;
+    background: #f4f7fc;
+    border: 1px solid #e3eaf5;
+    border-radius: 13px;
+    overflow: hidden;
+}
+
+.header .search-box input {
+    height: 48px;
+    padding: 0 16px;
+    border: none;
+    outline: none;
+    background: transparent;
+    width: 100%;
+}
+
+.header .search-box button {
+    height: 48px;
+    width: 55px;
+    flex-shrink: 0;
+    background: #155eef;
+    color: white;
+    font-size: 19px;
+    transition: 0.25s;
+}
+
+.header .search-box button:hover {
+    background: #0046c7;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.header-btn {
+    background: transparent;
+    color: #344054;
+    padding: 9px;
+    border-radius: 10px;
+    font-size: 17px;
+    transition: 0.25s;
+}
+
+.header-btn:hover {
+    background: #eef4ff;
+    color: #155eef;
+}
+
+.header-btn small {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.main-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    border-top: 1px solid #f0f2f5;
+}
+
+.main-nav a {
+    color: #475467;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 8px 14px;
+    border-radius: 9px;
+    transition: 0.25s;
+}
+
+.main-nav a:hover {
+    background: #eef4ff;
+    color: #155eef;
+}
+
+/* MOBILE HEADER */
+
+@media (max-width: 780px) {
+    .top-header {
+        min-height: 70px;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 10px 0;
+    }
+
+    .header .logo {
+        font-size: 25px;
+    }
+
+    .header .search-box {
+        order: 3;
+        flex-basis: 100%;
+        max-width: none;
+    }
+
+    .header-actions {
+        gap: 4px;
+    }
+
+    .header-btn {
+        font-size: 15px;
+        padding: 6px;
+    }
+
+    .main-nav {
+        gap: 3px;
+        overflow-x: auto;
+        justify-content: flex-start;
+    }
+
+    .main-nav a {
+        white-space: nowrap;
+        font-size: 12px;
+        padding: 7px 10px;
+    }
 }
