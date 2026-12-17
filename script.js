@@ -782,7 +782,7 @@ function setupSellForm() {
 
         const price =
             form.querySelector(
-                '[name="price"], #price'
+                '[name="price"], #sellprice'
             )?.value;
 
         const location =
