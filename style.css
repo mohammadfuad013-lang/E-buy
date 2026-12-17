@@ -3567,3 +3567,49 @@ padding-bottom: 55px;
         font-size: 13px;
     }
 }
+/* =================================
+   E-BUY — PREMIUM BRAND LOGO
+================================= */
+
+.header .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    color: #102d65;
+    font-size: 34px;
+    font-weight: 950;
+    letter-spacing: -2px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.header .logo span {
+    display: inline-grid;
+    place-items: center;
+    width: 43px;
+    height: 43px;
+    margin-right: 3px;
+    border-radius: 13px;
+    background: linear-gradient(135deg, #155eef, #4385ff);
+    color: #ffffff;
+    font-size: 29px;
+    font-weight: 950;
+    letter-spacing: -1px;
+    box-shadow: 0 5px 14px rgba(21, 94, 239, 0.22);
+}
+
+.header .logo:hover {
+    transform: translateY(-2px);
+}
+
+@media (max-width: 480px) {
+    .header .logo {
+        font-size: 27px;
+    }
+
+    .header .logo span {
+        width: 36px;
+        height: 36px;
+        font-size: 24px;
+    }
+}
