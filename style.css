@@ -3613,3 +3613,126 @@ padding-bottom: 55px;
         font-size: 24px;
     }
 }
+/* =================================
+   PROFESSIONAL E-BUY FOOTER
+================================= */
+
+.footer {
+    background: #0b1f3a;
+    color: #ffffff;
+    padding: 65px 7% 20px;
+    margin-top: 60px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 40px;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.footer-logo {
+    color: #ffffff !important;
+    font-size: 34px;
+    font-weight: 900;
+    text-decoration: none;
+}
+
+.footer-logo span {
+    display: inline-grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: #2563eb;
+    color: white;
+}
+
+.footer-column > p {
+    color: #b9c8dc;
+    line-height: 1.8;
+    max-width: 280px;
+    margin-top: 5px;
+}
+
+.footer-column h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.footer-column > a,
+.social-links a {
+    color: #b9c8dc;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.footer-column > a:hover,
+.social-links a:hover {
+    color: #60a5fa;
+    transform: translateX(5px);
+}
+
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.footer-bottom {
+    max-width: 1250px;
+    margin: 50px auto 0;
+    padding-top: 22px;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    color: #9fb0c8;
+    font-size: 13px;
+}
+
+/* TABLET */
+@media (max-width: 850px) {
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 500px) {
+    .footer {
+        padding: 45px 6% 20px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 20px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        margin-top: 35px;
+    }
+
+    .footer-column h3 {
+        font-size: 16px;
+    }
+
+    .footer-column > a,
+    .social-links a {
+        font-size: 13px;
+    }
+}
