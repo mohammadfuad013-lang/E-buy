@@ -2253,3 +2253,69 @@ button,
         font-size: 80px;
     }
 }
+/* =================================
+MOBILE HERO IMPROVEMENT
+================================= */
+
+@media (max-width: 768px) {
+
+.hero {
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 45px 20px 35px;
+gap: 20px;
+min-height: auto;
+text-align: center;
+}
+
+.hero-content {
+width: 100%;
+max-width: 600px;
+}
+
+.hero-content h1 {
+font-size: clamp(36px, 9vw, 52px);
+line-height: 1.12;
+margin: 20px 0;
+}
+
+.hero-content > p:not(.hero-small) {
+font-size: 17px;
+line-height: 1.7;
+}
+
+.hero-buttons {
+display: flex;
+flex-direction: column;
+gap: 12px;
+width: 100%;
+margin-top: 25px;
+}
+
+.hero-buttons .btn {
+width: 100%;
+justify-content: center;
+text-align: center;
+box-sizing: border-box;
+}
+
+.hero-image {
+width: 100%;
+min-height: auto;
+display: flex;
+justify-content: center;
+align-items: center;
+margin-top: 10px;
+}
+
+.hero-circle {
+width: 175px;
+height: 175px;
+font-size: 75px;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+}
