@@ -2587,3 +2587,47 @@ gap: 12px;
 }
 
 }
+/* E-BUY PREMIUM PRODUCT FILTERS */
+
+.products-toolbar {
+gap: 16px;
+margin-bottom: 28px;
+}
+
+.filter-group {
+gap: 12px;
+}
+
+.filter-group select {
+min-width: 150px;
+height: 48px;
+padding: 0 38px 0 15px;
+border: 1px solid #dce5f2;
+border-radius: 12px;
+background-color: #ffffff;
+color: #344054;
+font-size: 14px;
+font-weight: 600;
+cursor: pointer;
+outline: none;
+transition: 0.25s ease;
+}
+
+.filter-group select:focus {
+border-color: #155eef;
+box-shadow: 0 0 0 3px rgba(21, 94, 239, 0.1);
+}
+
+@media (max-width: 480px) {
+.filter-group {
+gap: 8px;
+}
+
+.filter-group select {
+    min-width: 0;
+    width: 50%;
+    font-size: 13px;
+    padding: 0 8px;
+}
+
+}
