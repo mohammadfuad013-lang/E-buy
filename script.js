@@ -226,7 +226,26 @@ function showToast(message) {
         toast.classList.remove("show");
     }, 2500);
 }
+/* =========================
+   PRODUCT RATING DISPLAY
+   ========================= */
 
+function getRatingInfo(productId) {
+
+    const rating = productRatings[productId];
+
+    if (!rating || rating.count === 0) {
+        return {
+            average: "0.0",
+            count: 0
+        };
+    }
+
+    return {
+        average: (rating.total / rating.count).toFixed(1),
+        count: rating.count
+    };
+}
 
 /* =========================
    RENDER PRODUCTS
