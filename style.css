@@ -2739,3 +2739,200 @@ padding-bottom: 55px;
         font-size: 13px;
     }
 }
+/* =================================
+E-BUY — PREMIUM EXCHANGE SECTION
+================================= */
+
+.exchange-section {
+padding-top: 80px;
+padding-bottom: 85px;
+background: #f8faff;
+}
+
+.exchange-section .section-heading {
+margin-bottom: 35px;
+}
+
+.exchange-section .section-heading h2 {
+color: #101828;
+font-size: clamp(26px, 5vw, 36px);
+font-weight: 900;
+line-height: 1.3;
+}
+
+/* Exchange grid */
+
+.exchange-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 24px;
+}
+
+/* Exchange cards */
+
+.exchange-grid .exchange-card {
+background: #ffffff;
+border: 1px solid #e5eaf3;
+border-radius: 22px;
+overflow: hidden;
+box-shadow: 0 6px 22px rgba(16, 24, 40, 0.05);
+transition: all 0.3s ease;
+}
+
+.exchange-grid .exchange-card:hover {
+transform: translateY(-7px);
+border-color: #b8ceff;
+box-shadow: 0 16px 35px rgba(21, 94, 239, 0.12);
+}
+
+/* Exchange image */
+
+.exchange-grid .exchange-image {
+height: 190px;
+display: grid;
+place-items: center;
+background: linear-gradient(135deg, #eaf1ff, #dce8ff);
+font-size: 75px;
+}
+
+/* Exchange content */
+
+.exchange-content {
+padding: 22px;
+}
+
+.exchange-label {
+display: inline-block;
+padding: 7px 12px;
+border-radius: 20px;
+background: #eaf1ff;
+color: #155eef;
+font-size: 10px;
+font-weight: 900;
+letter-spacing: 0.8px;
+}
+
+.exchange-content h3 {
+margin: 15px 0 9px;
+color: #101828;
+font-size: 21px;
+font-weight: 850;
+}
+
+.exchange-content p {
+color: #667085;
+font-size: 14px;
+line-height: 1.7;
+min-height: 48px;
+}
+
+.exchange-location {
+margin: 17px 0;
+color: #667085;
+font-size: 13px;
+}
+
+/* Request button */
+
+.exchange-request-btn {
+width: 100%;
+min-height: 46px;
+border: none;
+border-radius: 12px;
+background: #155eef;
+color: #ffffff;
+font-size: 14px;
+font-weight: 800;
+cursor: pointer;
+transition: 0.25s ease;
+}
+
+.exchange-request-btn:hover {
+background: #0046c7;
+box-shadow: 0 6px 15px rgba(21, 94, 239, 0.2);
+}
+
+/* Create exchange banner */
+
+.exchange-create {
+margin-top: 40px;
+padding: 35px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 25px;
+background: linear-gradient(120deg, #102d65, #155eef);
+border-radius: 22px;
+color: white;
+box-shadow: 0 12px 30px rgba(21, 94, 239, 0.16);
+}
+
+.exchange-create .section-label {
+color: #bcd2ff;
+}
+
+.exchange-create h2 {
+margin: 10px 0;
+color: white;
+font-size: 25px;
+font-weight: 900;
+}
+
+.exchange-create p:not(.section-label) {
+color: #e0eaff;
+line-height: 1.7;
+}
+
+.exchange-create .primary-btn {
+background: white;
+color: #155eef;
+white-space: nowrap;
+}
+
+.exchange-create .primary-btn:hover {
+background: #eaf1ff;
+}
+
+/* Mobile layout */
+
+@media (max-width: 780px) {
+.exchange-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+}
+
+@media (max-width: 520px) {
+.exchange-section {
+padding-top: 50px;
+padding-bottom: 55px;
+}
+
+.exchange-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+
+.exchange-grid .exchange-image {
+    height: 165px;
+}
+
+.exchange-content {
+    padding: 18px;
+}
+
+.exchange-create {
+    padding: 25px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.exchange-create h2 {
+    font-size: 21px;
+}
+
+.exchange-create .btn {
+    width: 100%;
+    text-align: center;
+}
+
+}
