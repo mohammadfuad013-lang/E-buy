@@ -141,6 +141,8 @@ let cart = JSON.parse(localStorage.getItem("ebuyCart")) || [];
 let wishlist = JSON.parse(localStorage.getItem("ebuyWishlist")) || [];
 let userListings = JSON.parse(localStorage.getItem("ebuyListings")) || [];
 let exchangeListings = JSON.parse(localStorage.getItem("ebuyExchanges")) || [];
+let productRatings =
+    JSON.parse(localStorage.getItem("ebuyRatings")) || {};
 
 
 /* =========================
