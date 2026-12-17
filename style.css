@@ -2677,3 +2677,65 @@ padding-bottom: 55px;
 }
 
 }
+/* =================================
+   E-BUY — MODERN CATEGORY CARDS
+================================= */
+
+.category-grid {
+    gap: 20px;
+}
+
+.category-card {
+    background: linear-gradient(145deg, #ffffff, #f5f8ff);
+    border: 1px solid #e4ebf7;
+    border-radius: 20px;
+    padding: 28px 15px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(16, 24, 40, 0.04);
+    transition: all 0.3s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-7px);
+    border-color: #155eef;
+    background: #eef4ff;
+    box-shadow: 0 14px 30px rgba(21, 94, 239, 0.12);
+}
+
+.category-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 15px;
+    border-radius: 18px;
+    background: #e8f0ff;
+    display: grid;
+    place-items: center;
+    font-size: 32px;
+}
+
+.category-card h3 {
+    color: #172033;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+@media (max-width: 480px) {
+    .category-grid {
+        gap: 12px;
+    }
+
+    .category-card {
+        padding: 22px 10px;
+        border-radius: 17px;
+    }
+
+    .category-icon {
+        width: 55px;
+        height: 55px;
+        font-size: 27px;
+    }
+
+    .category-card h3 {
+        font-size: 13px;
+    }
+}
