@@ -2338,98 +2338,66 @@ document.addEventListener(
 
 /* =========================
    MOBILE NAVIGATION
-   ========================= */
+========================= */
 
 function setupMobileNavigation() {
 
-    const nav =
-        document.querySelector(
-            ".main-nav"
-        );
+    const nav = document.querySelector(".main-nav");
+    const header = document.querySelector(".header");
 
-    if (!nav) return;
+    if (!nav || !header) return;
 
-    let menuButton =
-        document.querySelector(
-            ".mobile-menu-btn"
-        );
+    let menuButton = document.querySelector(".mobile-menu-btn");
 
     if (!menuButton) {
 
-        menuButton =
-            document.createElement(
-                "button"
-            );
+        menuButton = document.createElement("button");
 
-        menuButton.className =
-            "icon-btn mobile-menu-btn";
+        menuButton.className = "mobile-menu-btn";
+        menuButton.type = "button";
+        menuButton.textContent = "☰";
+        menuButton.setAttribute("aria-label", "Open navigation");
+        menuButton.setAttribute("aria-expanded", "false");
 
-        menuButton.innerHTML =
-            "☰";
+        const topHeader = document.querySelector(".top-header");
 
-        const headerActions =
-            document.querySelector(
-                ".header-actions"
-            );
-
-        if (headerActions) {
-            headerActions.prepend(
-                menuButton
-            );
-        }
+        topHeader.appendChild(menuButton);
     }
 
-    menuButton.addEventListener(
-        "click",
-        function() {
+    function closeMenu() {
+        nav.classList.remove("mobile-open");
+        menuButton.textContent = "☰";
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.setAttribute("aria-label", "Open navigation");
+    }
 
-            nav.classList.toggle(
-                "mobile-open"
-            );
+    menuButton.addEventListener("click", function() {
 
-            if (
-                nav.classList.contains(
-                    "mobile-open"
-                )
-            ) {
+        const isOpen = nav.classList.toggle("mobile-open");
 
-                nav.style.display =
-                    "flex";
+        menuButton.textContent = isOpen ? "✕" : "☰";
+        menuButton.setAttribute("aria-expanded", isOpen);
+        menuButton.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation" : "Open navigation"
+        );
 
-                nav.style.position =
-                    "absolute";
+    });
 
-                nav.style.top =
-                    "66px";
+    nav.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", closeMenu);
+    });
 
-                nav.style.left =
-                    "0";
-
-                nav.style.right =
-                    "0";
-
-                nav.style.background =
-                    "white";
-
-                nav.style.padding =
-                    "15px";
-
-                nav.style.flexDirection =
-                    "column";
-
-                nav.style.borderBottom =
-                    "1px solid #eaecf0";
-
-            } else {
-
-                nav.removeAttribute(
-                    "style"
-                );
-            }
+    document.addEventListener("click", function(event) {
+        if (
+            !nav.contains(event.target) &&
+            !menuButton.contains(event.target)
+        ) {
+            closeMenu();
         }
-    );
-}
+    });
 
+}
 
 setupMobileNavigation();
 
