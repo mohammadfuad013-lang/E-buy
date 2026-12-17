@@ -336,14 +336,22 @@ function filterProducts() {
 
     let filtered = [...products, ...userListings];
 
-    if (searchTerm) {
+   if (searchTerm) {
 
-        filtered = filtered.filter(product =>
-            product.name.toLowerCase().includes(searchTerm) ||
-            product.category.toLowerCase().includes(searchTerm) ||
-            product.location.toLowerCase().includes(searchTerm)
-        );
-    }
+    filtered = filtered.filter(product => {
+
+        const searchableText = [
+            product.name,
+            product.category,
+            product.location,
+            product.description,
+            product.condition
+        ].join(" ").toLowerCase();
+
+        return searchableText.includes(searchTerm);
+
+    });
+} 
 
     if (
         selectedCategory &&
