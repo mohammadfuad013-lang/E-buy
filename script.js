@@ -393,6 +393,30 @@ if (searchBtn) {
             ?.scrollIntoView({ behavior: "smooth" });
     });
 }
+/* CLEAR SEARCH BUTTON */
+
+if (searchInput) {
+
+    const clearSearchBtn = document.createElement("button");
+
+    clearSearchBtn.type = "button";
+    clearSearchBtn.className = "clear-search-btn";
+    clearSearchBtn.textContent = "✕";
+    clearSearchBtn.setAttribute("aria-label", "Clear search");
+
+    searchInput.parentElement.appendChild(clearSearchBtn);
+
+    clearSearchBtn.addEventListener("click", function() {
+
+        searchInput.value = "";
+
+        filterProducts();
+
+        searchInput.focus();
+
+    });
+
+}
 if (categoryFilter) {
     categoryFilter.addEventListener(
         "change",
