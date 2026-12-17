@@ -3896,3 +3896,55 @@ padding-bottom: 55px;
     color: white;
     transform: scale(1.1);
 }
+/* CUSTOMER REVIEWS */
+.review-section {
+    margin: 12px 0;
+    padding-top: 10px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.review-section h4 {
+    margin: 0 0 8px;
+    color: #1e293b;
+    font-size: 14px;
+}
+
+.review-list {
+    display: grid;
+    gap: 6px;
+    margin-bottom: 8px;
+}
+
+.review-item {
+    background: #f8fafc;
+    border-radius: 7px;
+    padding: 7px;
+    overflow-wrap: anywhere;
+}
+
+.review-item p {
+    margin: 0;
+    color: #475569;
+    font-size: 13px;
+}
+
+.review-section textarea {
+    width: 100%;
+    box-sizing: border-box;
+    resize: vertical;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    padding: 8px;
+    font: inherit;
+    font-size: 13px;
+}
+
+.review-section button {
+    margin-top: 6px;
+    border: 0;
+    border-radius: 7px;
+    padding: 8px 12px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
