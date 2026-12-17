@@ -2631,3 +2631,49 @@ gap: 8px;
 }
 
 }
+/* =================================
+E-BUY — PRODUCT SECTION HEADING
+================================= */
+
+.products-section {
+padding-top: 75px;
+padding-bottom: 80px;
+}
+
+.section-heading {
+margin-bottom: 28px;
+}
+
+.section-heading h2 {
+color: #101828;
+font-size: clamp(27px, 5vw, 36px);
+font-weight: 900;
+letter-spacing: -1px;
+margin: 8px 0 18px;
+}
+
+.section-heading p {
+color: #667085;
+font-size: 15px;
+line-height: 1.7;
+}
+
+.section-heading .section-label {
+color: #155eef;
+font-size: 12px;
+font-weight: 800;
+letter-spacing: 1.5px;
+text-transform: uppercase;
+}
+
+@media (max-width: 480px) {
+.products-section {
+padding-top: 45px;
+padding-bottom: 55px;
+}
+
+.section-heading {
+    margin-bottom: 22px;
+}
+
+}
