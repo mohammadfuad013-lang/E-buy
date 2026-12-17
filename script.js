@@ -284,6 +284,36 @@ function rateProduct(productId, stars) {
 
     showToast("Thank you for rating this product! ⭐");
 }
+/* SUBMIT CUSTOMER REVIEW */
+function submitReview(productId) {
+    const textarea = document.getElementById(`review-${productId}`);
+
+    if (!textarea) return;
+
+    const review = textarea.value.trim();
+
+    if (!review) {
+        showToast("Please write a review first.");
+        return;
+    }
+
+    if (!productReviews[productId]) {
+        productReviews[productId] = [];
+    }
+
+    productReviews[productId].push(review);
+
+    localStorage.setItem(
+        "ebuyReviews",
+        JSON.stringify(productReviews)
+    );
+
+    filterProducts();
+
+    showToast("Your review has been submitted! 💬");
+}
+
+window.submitReview = submitReview;
 
 /* =========================
    RENDER PRODUCTS
