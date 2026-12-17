@@ -3736,3 +3736,55 @@ padding-bottom: 55px;
         font-size: 13px;
     }
 }
+/* MOBILE HAMBURGER MENU */
+
+.mobile-menu-btn {
+    display: none;
+    border: none;
+    background: #eff6ff;
+    color: #155eef;
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    font-size: 24px;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+
+    .mobile-menu-btn {
+        display: inline-flex;
+    }
+
+    .main-nav {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 10px 20px;
+        background: #ffffff;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
+    }
+
+    .main-nav.mobile-open {
+        display: flex;
+    }
+
+    .main-nav a {
+        padding: 14px 10px;
+        border-bottom: 1px solid #eef2f7;
+    }
+
+    .main-nav a:last-child {
+        border-bottom: none;
+    }
+}
+
+@media (min-width: 769px) {
+    .mobile-menu-btn {
+        display: none !important;
+    }
+}
