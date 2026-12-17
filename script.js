@@ -170,14 +170,15 @@ const cartTotal =
 const searchInput =
     document.getElementById("searchInput") ||
     document.querySelector("#search");
+const searchBtn =
+    document.getElementById("searchBtn");
 
 const categoryFilter =
     document.getElementById("categoryFilter") ||
     document.querySelector("#category");
 
 const sortSelect =
-    document.getElementById("sortSelect") ||
-    document.querySelector("#sort");
+    document.getElementById("sortProducts");
 
 
 /* =========================
@@ -376,6 +377,14 @@ if (searchInput) {
     );
 }
 
+if (searchBtn) {
+    searchBtn.addEventListener("click", function() {
+        filterProducts();
+
+        document.getElementById("buy")
+            ?.scrollIntoView({ behavior: "smooth" });
+    });
+}
 if (categoryFilter) {
     categoryFilter.addEventListener(
         "change",
