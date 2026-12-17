@@ -649,20 +649,21 @@ function openProductModal(productId) {
             document.getElementById("productModal");
     }
 
-     content =
-        modal.querySelector(".modal-content-area");
+    const content =
+        modal.querySelector(
+            "#productModalContent, .modal-content-area"
+        );
 
-    content.innerHTML = 
+    if (!content) return;
 
+    content.innerHTML = `
         <div class="product-modal-content">
 
             <div class="product-modal-image">
-
                 <img
                     src="${product.image}"
                     alt="${product.name}"
                 >
-
             </div>
 
             <div class="product-modal-info">
@@ -677,9 +678,7 @@ function openProductModal(productId) {
                     ${formatPrice(product.price)}
                 </div>
 
-                <p>
-                    ${product.description}
-                </p>
+                <p>${product.description}</p>
 
                 <p>
                     <strong>Condition:</strong>
@@ -688,18 +687,17 @@ function openProductModal(productId) {
 
                 <p>
                     <strong>Location:</strong>
-                    📍 ${product.location}
+                    ${product.location}
                 </p>
 
                 <button
                     class="btn btn-primary btn-full"
                     onclick="addToCart(${product.id}); closeProductModal();"
                 >
-                    🛒 Add to Cart
+                    Add to Cart
                 </button>
 
             </div>
-
         </div>
     `;
 
