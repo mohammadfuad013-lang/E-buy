@@ -777,7 +777,7 @@ function setupSellForm() {
 
         const condition =
             form.querySelector(
-                '[name="condition"], #condition'
+                '[name="condition"], #sellCondition'
             )?.value;
 
         const price =
