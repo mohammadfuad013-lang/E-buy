@@ -3151,3 +3151,178 @@ padding-bottom: 55px;
         padding: 18px;
     }
 }
+/* =================================
+   E-BUY — PREMIUM HERO DESIGN
+================================= */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    min-height: 480px;
+    padding: 75px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    background: linear-gradient(120deg, #f4f7ff, #e7efff);
+    border-radius: 0 0 30px 30px;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 620px;
+}
+
+.hero-small {
+    display: inline-block;
+    padding: 9px 15px;
+    border-radius: 30px;
+    background: #dce8ff;
+    color: #155eef;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.hero-content h1 {
+    margin: 22px 0;
+    color: #101828;
+    font-size: clamp(42px, 6vw, 68px);
+    font-weight: 950;
+    line-height: 1.08;
+    letter-spacing: -2px;
+}
+
+.hero-content h1 span {
+    display: block;
+    color: #155eef;
+}
+
+.hero-content > p:not(.hero-small) {
+    max-width: 530px;
+    color: #667085;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.hero-buttons .btn {
+    min-height: 48px;
+    padding: 14px 20px;
+    border-radius: 12px;
+    font-weight: 800;
+    transition: 0.25s ease;
+}
+
+.hero-buttons .btn:hover {
+    transform: translateY(-3px);
+}
+
+.hero-buttons .primary-btn {
+    background: #155eef;
+    color: #ffffff;
+    box-shadow: 0 8px 18px rgba(21,94,239,0.2);
+}
+
+.hero-buttons .secondary-btn {
+    background: #ffffff;
+    color: #155eef;
+    border: 1px solid #d5e1f7;
+}
+
+/* Hero illustration */
+
+.hero-image {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    place-items: center;
+    flex: 0 0 300px;
+    min-height: 300px;
+}
+
+.hero-circle {
+    width: 260px;
+    height: 260px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #155eef, #73a1ff);
+    box-shadow: 0 25px 55px rgba(21,94,239,0.22);
+    font-size: 105px;
+    animation: heroFloat 4s ease-in-out infinite;
+}
+
+@keyframes heroFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* Mobile design */
+
+@media (max-width: 780px) {
+    .hero {
+        min-height: auto;
+        padding: 55px 6%;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-content > p:not(.hero-small) {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        flex-basis: auto;
+        min-height: 210px;
+    }
+
+    .hero-circle {
+        width: 190px;
+        height: 190px;
+        font-size: 80px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 45px 18px;
+    }
+
+    .hero-content h1 {
+        font-size: 43px;
+        letter-spacing: -1.5px;
+    }
+
+    .hero-content > p:not(.hero-small) {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+}
