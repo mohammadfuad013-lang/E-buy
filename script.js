@@ -321,12 +321,14 @@ window.submitReview = submitReview;
 
 function renderProducts(list = products) {
 
-    if (!productGrid) return;
+    if (!productGrid) {
+        console.error("Product grid not found!");
+        return;
+    }
 
     if (list.length === 0) {
         productGrid.innerHTML = `
             <div class="empty-state">
-                <div class="empty-state-icon">🔍</div>
                 <h3>No products found</h3>
                 <p>Try another search or category.</p>
             </div>
@@ -337,16 +339,14 @@ function renderProducts(list = products) {
     productGrid.innerHTML = list.map(product => {
 
         const isFavorite = wishlist.includes(product.id);
-       const rating = getRatingInfo(product.id);
+        const rating = getRatingInfo(product.id);
 
         return `
             <article class="product-card">
 
                 <button
                     class="wishlist-btn ${isFavorite ? "active" : ""}"
-                    onclick="toggleWishlist(${product.id})"
-                    aria-label="Add to wishlist"
-                >
+                    onclick="toggleWishlist(${product.id})">
                     ${isFavorite ? "♥" : "♡"}
                 </button>
 
@@ -354,9 +354,7 @@ function renderProducts(list = products) {
                     <img
                         src="${product.image}"
                         alt="${product.name}"
-                        loading="lazy"
-                        onerror="this.style.display='none'"
-                    >
+                        loading="lazy">
                 </div>
 
                 <div class="product-info">
@@ -368,29 +366,49 @@ function renderProducts(list = products) {
                     <h3 class="product-name">
                         ${product.name}
                     </h3>
+
                     <div class="product-rating">
-    <span>⭐ ${rating.average}</span>
-    <small>(${rating.count} ratings)</small>
-</div>
-<div class="rating-actions">
-    <span>Rate this product:</span>
+                        ⭐ ${rating.average}
+                        <small>(${rating.count} ratings)</small>
+                    </div>
 
-    <div class="rating-stars">
-        ${[1, 2, 3, 4, 5].map(star => `
-            <button
-                type="button"
-                onclick="rateProduct(${product.id}, ${star})"
-                aria-label="Rate ${star} stars"
-            >★</button>
-        `).join("")}
-    </div>
-</div>
-/* =========================================================
-   E-BUY MARKETPLACE
-   BUY • SELL • EXCHANGE
-   Complete JavaScript
-   ========================================================= */
+                    <div class="rating-actions">
+                        <span>Rate this product:</span>
 
+                        <div class="rating-stars">
+                            ${[1, 2, 3, 4, 5].map(star => `
+                                <button
+                                    type="button"
+                                    onclick="rateProduct(${product.id}, ${star})">
+                                    ★
+                                </button>
+                            `).join("")}
+                        </div>
+                    </div>
+
+                    <h3 class="product-price">
+                        ${Number(product.price).toLocaleString()} ETB
+                    </h3>
+
+                    <p class="product-location">
+                        📍 ${product.location}
+                    </p>
+
+                    <p class="product-condition">
+                        ${product.condition}
+                    </p>
+
+                    <p class="product-description">
+                        ${product.description}
+                    </p>
+
+                </div>
+
+            </article>
+        `;
+
+    }).join("");
+}
 
 /* =========================
    PRODUCT DATABASE
