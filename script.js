@@ -2496,13 +2496,13 @@ function setupMobileNavigation() {
         menuButton.setAttribute("aria-label", "Open navigation");
         menuButton.setAttribute("aria-expanded", "false");
 
-        const topHeader = document.querySelector(".top-header");
+       const topHeader = document.querySelector(".top-header");
 
 if (topHeader) {
     topHeader.appendChild(menuButton);
 } else {
     header.appendChild(menuButton);
-}
+} 
 
     function closeMenu() {
         nav.classList.remove("mobile-open");
