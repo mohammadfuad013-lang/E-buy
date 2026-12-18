@@ -2558,6 +2558,7 @@ function updateCounters() {
 document.addEventListener(
     "DOMContentLoaded",
     function() {
+      checkLoginStatus(); 
 
         renderProducts(
             [...products, ...userListings]
