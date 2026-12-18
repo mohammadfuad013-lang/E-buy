@@ -2498,11 +2498,7 @@ function setupMobileNavigation() {
 
        const topHeader = document.querySelector(".top-header");
 
-if (topHeader) {
-    topHeader.appendChild(menuButton);
-} else {
-    header.appendChild(menuButton);
-} 
+topHeader.appendChild(menuButton);
 
     function closeMenu() {
         nav.classList.remove("mobile-open");
