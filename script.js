@@ -2493,17 +2493,27 @@ function setupMobileNavigation() {
         menuButton.className = "mobile-menu-btn";
         menuButton.type = "button";
         menuButton.textContent = "☰";
+
         menuButton.setAttribute("aria-label", "Open navigation");
         menuButton.setAttribute("aria-expanded", "false");
 
-       const topHeader = document.querySelector(".top-header");
+        const topHeader = document.querySelector(".top-header");
 
-topHeader.appendChild(menuButton);
+        if (topHeader) {
+            topHeader.appendChild(menuButton);
+        } else {
+            header.appendChild(menuButton);
+        }
+    }
 
     function closeMenu() {
+
         nav.classList.remove("mobile-open");
+
         menuButton.textContent = "☰";
+
         menuButton.setAttribute("aria-expanded", "false");
+
         menuButton.setAttribute("aria-label", "Open navigation");
     }
 
@@ -2512,7 +2522,9 @@ topHeader.appendChild(menuButton);
         const isOpen = nav.classList.toggle("mobile-open");
 
         menuButton.textContent = isOpen ? "✕" : "☰";
+
         menuButton.setAttribute("aria-expanded", isOpen);
+
         menuButton.setAttribute(
             "aria-label",
             isOpen ? "Close navigation" : "Open navigation"
@@ -2521,16 +2533,20 @@ topHeader.appendChild(menuButton);
     });
 
     nav.querySelectorAll("a").forEach(link => {
+
         link.addEventListener("click", closeMenu);
+
     });
 
     document.addEventListener("click", function(event) {
+
         if (
             !nav.contains(event.target) &&
             !menuButton.contains(event.target)
         ) {
             closeMenu();
         }
+
     });
 
 }
